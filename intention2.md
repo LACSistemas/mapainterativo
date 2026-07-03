@@ -1,0 +1,1 @@
+This is working wonderfully, BUT, I want to relay all the information on this map ON THE MAP, in a static way in the map, without interactivity and still showing all the information, is that possible

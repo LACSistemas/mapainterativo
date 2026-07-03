@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "estado": "Espírito Santo",
+    "uf": "ES",
+    "fonte_documento": "Relatório ES.pages",
+    "gerado_em": "2026-07-02",
+    "uso_previsto": "Entrada para WebApp interativo com mapa municipal do ES via GeoJSON/IBGE/geobr.",
+    "chave_join_recomendada": "codigo_ibge",
+    "observacao_importante": "Estruturado em nível municipal. O relatório anexado não trouxe boletins de ocorrência em formato tabular/quantificado; por isso, boletins_ocorrencia foi deixado como array vazio. Nomes individuais e detalhes pessoais foram removidos para manter o dataset adequado para exibição pública."
+  },
+  "municipios": [
+    {
+      "codigo_ibge": "3205309",
+      "municipio": "Vitória",
+      "uf": "ES",
+      "categoria_mapa": "pcv_cv_com_disputa_tcp_pcc",
+      "status_predominancia": "disputado_com_eixo_pcv_cv_relevante",
+      "faccao_predominante": "PCV/CV",
+      "grupos_mencionados": [
+        "PCV",
+        "CV",
+        "TCP",
+        "PCC"
+      ],
+      "nivel_conflito": "alto",
+      "dinamica_resumida": "Capital com eixo PCV/CV relevante e presença de áreas sob influência TCP/PCC. O relatório descreve disputa territorial em múltiplos pontos da cidade.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Vitória",
+        "predominancia": "PCV/CV, com disputa TCP/PCC",
+        "resumo": "Cenário urbano fragmentado, com disputa entre blocos faccionais.",
+        "nivel": "alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.A. Vitória"
+      }
+    },
+    {
+      "codigo_ibge": "3205200",
+      "municipio": "Vila Velha",
+      "uf": "ES",
+      "categoria_mapa": "disputa_pcv_cv_tcp_pcc",
+      "status_predominancia": "disputado",
+      "faccao_predominante": "Disputa PCV/CV x TCP/PCC",
+      "grupos_mencionados": [
+        "PCV",
+        "CV",
+        "TCP",
+        "PCC"
+      ],
+      "nivel_conflito": "muito_alto",
+      "dinamica_resumida": "Município descrito como altamente volátil, com racha interno do PCV, avanço do eixo PCV/CV e investidas do consórcio TCP/PCC em áreas estratégicas.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Vila Velha",
+        "predominancia": "Disputa PCV/CV x TCP/PCC",
+        "resumo": "Território muito volátil, marcado por racha interno e disputa entre blocos.",
+        "nivel": "muito alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.B. Vila Velha"
+      }
+    },
+    {
+      "codigo_ibge": "3205002",
+      "municipio": "Serra",
+      "uf": "ES",
+      "categoria_mapa": "disputa_pcv_cv_tcp_pcc",
+      "status_predominancia": "disputado",
+      "faccao_predominante": "Disputa PCV/CV x TCP/PCC",
+      "grupos_mencionados": [
+        "PCV",
+        "CV",
+        "TCP",
+        "PCC"
+      ],
+      "nivel_conflito": "alto",
+      "dinamica_resumida": "Cenário com presença de blocos PCV/CV e TCP/PCC em diferentes áreas. O relatório aponta disputas em regiões urbanas e costeiras do município.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Serra",
+        "predominancia": "Disputa PCV/CV x TCP/PCC",
+        "resumo": "Município dividido entre frentes de influência e zonas de disputa.",
+        "nivel": "alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.C. Serra"
+      }
+    },
+    {
+      "codigo_ibge": "3201308",
+      "municipio": "Cariacica",
+      "uf": "ES",
+      "categoria_mapa": "tcp_afc_com_enclaves_pcv",
+      "status_predominancia": "misto_com_predominio_tcp_afc",
+      "faccao_predominante": "TCP/AFC, com presença PCV e grupos independentes",
+      "grupos_mencionados": [
+        "TCP",
+        "AFC",
+        "PCV",
+        "Independentes"
+      ],
+      "nivel_conflito": "alto",
+      "dinamica_resumida": "Município com frentes TCP/AFC relevantes, presença do PCV em áreas específicas e registro de grupos locais independentes segundo o relatório.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Cariacica",
+        "predominancia": "TCP/AFC, com presença PCV",
+        "resumo": "Cenário misto, com múltiplas frentes e presença de grupos independentes.",
+        "nivel": "alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.D. Cariacica"
+      }
+    },
+    {
+      "codigo_ibge": "3201506",
+      "municipio": "Colatina",
+      "uf": "ES",
+      "categoria_mapa": "pcv_cv_com_resistencia_tcp",
+      "status_predominancia": "predominante_com_resistencia",
+      "faccao_predominante": "PCV/CV",
+      "grupos_mencionados": [
+        "PCV",
+        "CV",
+        "TCP"
+      ],
+      "nivel_conflito": "alto",
+      "dinamica_resumida": "Relatório descreve predominância associada ao eixo PCV/CV em vários bairros, com resistência localizada do TCP.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Colatina",
+        "predominancia": "PCV/CV, com resistência TCP",
+        "resumo": "Influência PCV/CV ampla com focos de resistência adversária.",
+        "nivel": "alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.E. Interior — Colatina"
+      }
+    },
+    {
+      "codigo_ibge": "3204906",
+      "municipio": "São Mateus",
+      "uf": "ES",
+      "categoria_mapa": "pcc_bdm",
+      "status_predominancia": "disputado",
+      "faccao_predominante": "Disputa PCC x BDM",
+      "grupos_mencionados": [
+        "PCC",
+        "BDM"
+      ],
+      "nivel_conflito": "alto",
+      "dinamica_resumida": "Relatório aponta conflito entre facções externas, com disputa entre PCC e Bonde do Maluco, sem protagonismo dos blocos capixabas tradicionais.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "São Mateus",
+        "predominancia": "Disputa PCC x BDM",
+        "resumo": "Conflito descrito entre facções externas pela região norte.",
+        "nivel": "alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.E. Interior — São Mateus"
+      }
+    },
+    {
+      "codigo_ibge": "3203056",
+      "municipio": "Jaguaré",
+      "uf": "ES",
+      "categoria_mapa": "fragmentado",
+      "status_predominancia": "fragmentado",
+      "faccao_predominante": "Fragmentação entre grupos independentes, TCP e CV",
+      "grupos_mencionados": [
+        "Independentes",
+        "TCP",
+        "CV"
+      ],
+      "nivel_conflito": "alto",
+      "dinamica_resumida": "Município descrito como fragmentado em múltiplas frentes armadas, sem predominância única clara.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Jaguaré",
+        "predominancia": "Fragmentado",
+        "resumo": "Cenário pulverizado entre grupos independentes e facções rivais.",
+        "nivel": "alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.E. Interior — Jaguaré"
+      }
+    },
+    {
+      "codigo_ibge": "3200607",
+      "municipio": "Aracruz",
+      "uf": "ES",
+      "categoria_mapa": "tcp_pcv",
+      "status_predominancia": "disputado",
+      "faccao_predominante": "Disputa TCP x PCV",
+      "grupos_mencionados": [
+        "TCP",
+        "PCV"
+      ],
+      "nivel_conflito": "medio_alto",
+      "dinamica_resumida": "Relatório indica áreas de influência do TCP e áreas vizinhas sob domínio ou influência do PCV.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Aracruz",
+        "predominancia": "Disputa TCP x PCV",
+        "resumo": "Município com frentes territoriais rivais descritas no relatório.",
+        "nivel": "médio-alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.E. Interior — Aracruz"
+      }
+    },
+    {
+      "codigo_ibge": "3200904",
+      "municipio": "Barra de São Francisco",
+      "uf": "ES",
+      "categoria_mapa": "conflito_local_independente",
+      "status_predominancia": "conflito_local",
+      "faccao_predominante": "Grupos locais independentes",
+      "grupos_mencionados": [
+        "Grupos locais independentes"
+      ],
+      "nivel_conflito": "medio_alto",
+      "dinamica_resumida": "Relatório descreve conflito microrregional entre grupos locais, sem filiação clara às macrofacções.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Barra de São Francisco",
+        "predominancia": "Grupos locais independentes",
+        "resumo": "Conflito local sem filiação clara a macrofacções.",
+        "nivel": "médio-alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.E. Interior — Barra de São Francisco"
+      }
+    },
+    {
+      "codigo_ibge": "3202405",
+      "municipio": "Guarapari",
+      "uf": "ES",
+      "categoria_mapa": "pcc_tcp_com_presenca_independente_pcv",
+      "status_predominancia": "misto",
+      "faccao_predominante": "PCC/TCP, com presença independente ou alinhada ao PCV",
+      "grupos_mencionados": [
+        "PCC",
+        "TCP",
+        "PCV",
+        "Independentes"
+      ],
+      "nivel_conflito": "medio_alto",
+      "dinamica_resumida": "Relatório aponta influência consorciada PCC/TCP em parte do município e presença de frente independente ou alinhada ao PCV em outra região.",
+      "boletins_ocorrencia": [],
+      "observacoes_bo": "O relatório não trouxe BOs individualizados ou contagem por município.",
+      "tooltip": {
+        "titulo": "Guarapari",
+        "predominancia": "PCC/TCP, com presença PCV/independente",
+        "resumo": "Cenário misto com influência consorciada e frente local separada.",
+        "nivel": "médio-alto"
+      },
+      "fonte_interna": {
+        "documento": "Relatório ES.pages",
+        "secao": "2.E. Interior — Guarapari"
+      }
+    }
+  ],
+  "categorias_mapa": {
+    "pcv_cv_com_disputa_tcp_pcc": {
+      "label": "PCV/CV com disputa TCP/PCC",
+      "descricao": "Município com eixo PCV/CV relevante e presença/disputa TCP/PCC."
+    },
+    "disputa_pcv_cv_tcp_pcc": {
+      "label": "Disputa PCV/CV x TCP/PCC",
+      "descricao": "Município sem predominância única clara entre os blocos."
+    },
+    "tcp_afc_com_enclaves_pcv": {
+      "label": "TCP/AFC com presença PCV",
+      "descricao": "Município com presença TCP/AFC relevante e áreas de influência PCV."
+    },
+    "pcv_cv_com_resistencia_tcp": {
+      "label": "PCV/CV com resistência TCP",
+      "descricao": "Município com predominância PCV/CV e resistência localizada do TCP."
+    },
+    "pcc_bdm": {
+      "label": "PCC x BDM",
+      "descricao": "Município com disputa entre facções externas."
+    },
+    "fragmentado": {
+      "label": "Fragmentado",
+      "descricao": "Município com múltiplas frentes sem predominância única."
+    },
+    "tcp_pcv": {
+      "label": "TCP x PCV",
+      "descricao": "Município com disputa entre TCP e PCV."
+    },
+    "conflito_local_independente": {
+      "label": "Conflito local independente",
+      "descricao": "Município com conflito local sem macrofacção predominante."
+    },
+    "pcc_tcp_com_presenca_independente_pcv": {
+      "label": "PCC/TCP com presença PCV/independente",
+      "descricao": "Município com influência PCC/TCP e presença local paralela."
+    }
+  }
+}

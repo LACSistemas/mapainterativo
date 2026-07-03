@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #f9f9f7;
+  color: #0b0b0b;
+}
+
+.municipio-tooltip {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}

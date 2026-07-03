@@ -1,0 +1,635 @@
+{
+  "schema_version": "2.0",
+  "metadata": {
+    "titulo": "Mapeamento analítico territorial - Espírito Santo",
+    "uf": "ES",
+    "estado": "Espírito Santo",
+    "fonte_documento": "Relatorio_Analitico_Inteligencia (1).docx",
+    "gerado_em": "2026-07-02",
+    "uso_previsto": "WebApp interativo com mapa municipal do Espírito Santo usando GeoJSON/IBGE/geobr.",
+    "chave_join_recomendada": "codigo_ibge",
+    "nivel_exibicao_recomendado": "municipal_com_detalhamento_territorial_em_painel_lateral",
+    "nota_seguranca": "JSON estruturado para visualização analítica pública/gerencial. Nomes de pessoas, apelidos, prisões, vínculos pessoais e detalhes operacionais foram omitidos. O foco é territorial, faccional e descritivo por município/área.",
+    "campos_omitidos": [
+      "nomes_de_liderancas",
+      "apelidos_individuais",
+      "locais_de_custodia",
+      "detalhes_operacionais_sensiveis",
+      "vinculos_familiares_individuais"
+    ]
+  },
+  "macro_aliancas": [
+    {
+      "id": "tcp_pcc_afc",
+      "nome": "Consórcio TCP / PCC / AFC",
+      "grupos": [
+        "TCP",
+        "PCC",
+        "AFC"
+      ],
+      "tipo": "aliança estratégica",
+      "descricao_resumida": "Bloco associado à cooperação entre TCP, PCC e AFC, com atuação em áreas urbanas e uso de alianças locais contra a expansão do eixo PCV/CV.",
+      "categoria_mapa": "bloco_tcp_pcc_afc"
+    },
+    {
+      "id": "pcv_cv",
+      "nome": "Eixo PCV / CV",
+      "grupos": [
+        "PCV",
+        "CV"
+      ],
+      "tipo": "aliança orgânica",
+      "descricao_resumida": "Bloco formado pela aproximação entre PCV e Comando Vermelho, descrito no relatório como eixo de expansão territorial no Espírito Santo.",
+      "categoria_mapa": "bloco_pcv_cv"
+    },
+    {
+      "id": "bdm_pcc_norte",
+      "nome": "Conflito externo BDM x PCC",
+      "grupos": [
+        "BDM",
+        "PCC"
+      ],
+      "tipo": "conflito regional externo",
+      "descricao_resumida": "Conflito concentrado no extremo norte do estado, especialmente em São Mateus, envolvendo grupos externos ao eixo tradicional capixaba.",
+      "categoria_mapa": "conflito_bdm_pcc"
+    }
+  ],
+  "municipios": [
+    {
+      "codigo_ibge": "3205309",
+      "municipio": "Vitória",
+      "uf": "ES",
+      "regiao_relatorio": "Grande Vitória",
+      "status_predominancia": "fragmentado_com_disputa",
+      "faccao_predominante": "Sem predominância única",
+      "grupos_mencionados": [
+        "PCV",
+        "CV",
+        "TCP",
+        "PCC"
+      ],
+      "macro_blocos_presentes": [
+        "pcv_cv",
+        "tcp_pcc_afc"
+      ],
+      "nivel_conflito": "alto",
+      "categoria_mapa": "disputa_pcv_cv_tcp_pcc",
+      "dinamica_resumida": "Capital com múltiplas áreas de influência, incluindo eixo PCV/CV e frentes TCP/PCC. O relatório indica fragmentação territorial e disputa entre blocos.",
+      "territorios_mencionados": [
+        {
+          "nome": "Complexo da Penha e Bonfim",
+          "grupo_associado": "PCV",
+          "status": "área de influência",
+          "observacao": "Descrito como eixo central da facção no município."
+        },
+        {
+          "nome": "São Benedito",
+          "grupo_associado": "PCV",
+          "status": "área de influência",
+          "observacao": "Área relacionada ao mesmo eixo territorial."
+        },
+        {
+          "nome": "Tabuazeiro e Itararé",
+          "grupo_associado": "TCP",
+          "status": "área de influência",
+          "observacao": "Área descrita como reduto TCP."
+        },
+        {
+          "nome": "Morro do Jaburu",
+          "grupo_associado": "TCP",
+          "status": "área de influência",
+          "observacao": "Área associada à frente TCP."
+        },
+        {
+          "nome": "Mário Cypreste / Alagoano",
+          "grupo_associado": "PCC/TCP",
+          "status": "área de influência",
+          "observacao": "Área vinculada ao bloco PCC/TCP."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Vitória",
+        "linha_1": "Cenário fragmentado",
+        "linha_2": "PCV/CV x TCP/PCC",
+        "nivel": "Alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3205200",
+      "municipio": "Vila Velha",
+      "uf": "ES",
+      "regiao_relatorio": "Grande Vitória",
+      "status_predominancia": "muito_fragmentado_e_volatil",
+      "faccao_predominante": "Sem predominância única",
+      "grupos_mencionados": [
+        "PCV",
+        "CV",
+        "TCP",
+        "PCC"
+      ],
+      "macro_blocos_presentes": [
+        "pcv_cv",
+        "tcp_pcc_afc"
+      ],
+      "nivel_conflito": "muito_alto",
+      "categoria_mapa": "disputa_pcv_cv_tcp_pcc",
+      "dinamica_resumida": "Município descrito como altamente volátil, com racha interno no eixo PCV, avanço do CV e investidas do bloco TCP/PCC em áreas estratégicas.",
+      "territorios_mencionados": [
+        {
+          "nome": "Grande Terra Vermelha",
+          "grupo_associado": "PCV/CV",
+          "status": "área de influência",
+          "observacao": "Área central no racha interno e na aproximação com o CV."
+        },
+        {
+          "nome": "Ulisses Guimarães e 23 de Maio",
+          "grupo_associado": "TCP",
+          "status": "reduto",
+          "observacao": "Áreas descritas como redutos TCP na Grande Terra Vermelha."
+        },
+        {
+          "nome": "Grande Santa Rita - Zumbi / Santa Rita",
+          "grupo_associado": "TCP",
+          "status": "predomínio local",
+          "observacao": "Área descrita como fortemente dominada pelo TCP."
+        },
+        {
+          "nome": "Ilha das Flores / Vila Garrido / Pingo D'Água",
+          "grupo_associado": "PCV",
+          "status": "enclave",
+          "observacao": "Áreas apontadas como enclaves PCV em território disputado."
+        },
+        {
+          "nome": "Ilha dos Ayres",
+          "grupo_associado": "TCP",
+          "status": "área estratégica",
+          "observacao": "Área com relevância intermunicipal no relatório."
+        },
+        {
+          "nome": "Morro da Boa Vista",
+          "grupo_associado": "PCV",
+          "status": "área de influência",
+          "observacao": "Área de suporte e presença PCV."
+        },
+        {
+          "nome": "Aribiri e Dom João Batista",
+          "grupo_associado": "PCC/TCP x PCV",
+          "status": "disputa",
+          "observacao": "Área descrita como ponto de confronto entre blocos."
+        },
+        {
+          "nome": "Cobi e Vasco da Gama",
+          "grupo_associado": "guerra interna",
+          "status": "conflito interno",
+          "observacao": "Área marcada por ruptura e conflito interno no relatório."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Vila Velha",
+        "linha_1": "Município mais volátil",
+        "linha_2": "Racha PCV/CV e avanço TCP/PCC",
+        "nivel": "Muito alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3205002",
+      "municipio": "Serra",
+      "uf": "ES",
+      "regiao_relatorio": "Grande Vitória",
+      "status_predominancia": "dividido_por_blocos",
+      "faccao_predominante": "Sem predominância única",
+      "grupos_mencionados": [
+        "TCP",
+        "PCC",
+        "PCV",
+        "CV"
+      ],
+      "macro_blocos_presentes": [
+        "tcp_pcc_afc",
+        "pcv_cv"
+      ],
+      "nivel_conflito": "alto",
+      "categoria_mapa": "disputa_pcv_cv_tcp_pcc",
+      "dinamica_resumida": "Município dividido entre áreas de aliança TCP/PCC, áreas PCV, áreas CV e pontos de disputa costeira.",
+      "territorios_mencionados": [
+        {
+          "nome": "Serra Sede / Santo Antônio / Divinópolis",
+          "grupo_associado": "TCP/PCC",
+          "status": "área operacional conjunta",
+          "observacao": "Área descrita como hub do bloco TCP/PCC."
+        },
+        {
+          "nome": "Serra Dourada I, II e III",
+          "grupo_associado": "PCV",
+          "status": "área de influência",
+          "observacao": "Área associada à gerência PCV."
+        },
+        {
+          "nome": "Planalto Serrano",
+          "grupo_associado": "CV",
+          "status": "predomínio local",
+          "observacao": "Área descrita como dividida em blocos sob influência CV."
+        },
+        {
+          "nome": "Das Laranjeiras / Jacaraípe",
+          "grupo_associado": "TCP x PCV",
+          "status": "disputa",
+          "observacao": "Disputa territorial entre ruas/áreas citadas."
+        },
+        {
+          "nome": "Balneário de Carapebus",
+          "grupo_associado": "TCP x PCV",
+          "status": "disputa histórica",
+          "observacao": "Área descrita como disputa persistente."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Serra",
+        "linha_1": "Divisão por blocos",
+        "linha_2": "TCP/PCC, PCV e CV",
+        "nivel": "Alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3201308",
+      "municipio": "Cariacica",
+      "uf": "ES",
+      "regiao_relatorio": "Grande Vitória",
+      "status_predominancia": "misto_com_frentes_locais",
+      "faccao_predominante": "TCP/AFC com áreas PCV e independentes",
+      "grupos_mencionados": [
+        "TCP",
+        "AFC",
+        "PCV",
+        "Independentes"
+      ],
+      "macro_blocos_presentes": [
+        "tcp_pcc_afc",
+        "pcv_cv"
+      ],
+      "nivel_conflito": "alto",
+      "categoria_mapa": "tcp_afc_pcv_independentes",
+      "dinamica_resumida": "Município com frentes TCP/AFC, áreas PCV e territórios independentes. O relatório aponta rupturas e realinhamentos locais.",
+      "territorios_mencionados": [
+        {
+          "nome": "Porto Novo / Morro do Quiabo / Flexal II",
+          "grupo_associado": "TCP",
+          "status": "área de influência",
+          "observacao": "Frentes associadas ao TCP, com conflito agravado por dissidência local."
+        },
+        {
+          "nome": "Mucuri / Vila Independência",
+          "grupo_associado": "AFC + TCP",
+          "status": "reduto",
+          "observacao": "Área da Família Capixaba alinhada ao TCP."
+        },
+        {
+          "nome": "São Francisco e Santo André",
+          "grupo_associado": "TCP",
+          "status": "área de influência",
+          "observacao": "Área vinculada ao realinhamento de antiga frente PCV para TCP."
+        },
+        {
+          "nome": "Campina Grande / Santa Bárbara / Industrial",
+          "grupo_associado": "PCV",
+          "status": "área de influência",
+          "observacao": "Território associado ao chamado Bonde do BI no relatório."
+        },
+        {
+          "nome": "Nova Rosa da Penha II",
+          "grupo_associado": "Independentes",
+          "status": "atuação autônoma",
+          "observacao": "Área descrita como não alinhada formalmente a TCP ou PCV."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Cariacica",
+        "linha_1": "TCP/AFC, PCV e independentes",
+        "linha_2": "Múltiplas frentes locais",
+        "nivel": "Alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3201506",
+      "municipio": "Colatina",
+      "uf": "ES",
+      "regiao_relatorio": "Interior - Norte/Noroeste",
+      "status_predominancia": "pcv_cv_com_resistencia_tcp",
+      "faccao_predominante": "PCV/CV",
+      "grupos_mencionados": [
+        "PCV",
+        "CV",
+        "TCP"
+      ],
+      "macro_blocos_presentes": [
+        "pcv_cv",
+        "tcp_pcc_afc"
+      ],
+      "nivel_conflito": "alto",
+      "categoria_mapa": "pcv_cv_resistencia_tcp",
+      "dinamica_resumida": "Relatório descreve predominância PCV/CV em vários bairros e resistência TCP em área específica.",
+      "territorios_mencionados": [
+        {
+          "nome": "Tropa do Urso / múltiplos bairros",
+          "grupo_associado": "PCV/CV",
+          "status": "predominância",
+          "observacao": "Relatório menciona controle de 12 bairros pelo grupo associado ao PCV/CV."
+        },
+        {
+          "nome": "São Miguel",
+          "grupo_associado": "TCP",
+          "status": "resistência",
+          "observacao": "Área descrita como reduto de resistência TCP."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Colatina",
+        "linha_1": "Predominância PCV/CV",
+        "linha_2": "Resistência TCP",
+        "nivel": "Alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3204906",
+      "municipio": "São Mateus",
+      "uf": "ES",
+      "regiao_relatorio": "Interior - Norte",
+      "status_predominancia": "conflito_externo",
+      "faccao_predominante": "Disputa PCC x BDM",
+      "grupos_mencionados": [
+        "PCC",
+        "BDM"
+      ],
+      "macro_blocos_presentes": [
+        "bdm_pcc_norte"
+      ],
+      "nivel_conflito": "alto",
+      "categoria_mapa": "pcc_bdm",
+      "dinamica_resumida": "Município descrito como palco de conflito entre facções externas, sem protagonismo central de PCV ou TCP capixabas.",
+      "territorios_mencionados": [
+        {
+          "nome": "São Mateus",
+          "grupo_associado": "PCC x BDM",
+          "status": "disputa municipal",
+          "observacao": "Conflito descrito de forma municipal, sem detalhamento por bairro no resumo estruturado."
+        }
+      ],
+      "tooltip": {
+        "titulo": "São Mateus",
+        "linha_1": "Conflito externo",
+        "linha_2": "PCC x BDM",
+        "nivel": "Alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3203056",
+      "municipio": "Jaguaré",
+      "uf": "ES",
+      "regiao_relatorio": "Interior - Norte",
+      "status_predominancia": "fragmentacao_total",
+      "faccao_predominante": "Fragmentado",
+      "grupos_mencionados": [
+        "Independentes",
+        "TCP",
+        "CV"
+      ],
+      "macro_blocos_presentes": [
+        "pcv_cv",
+        "tcp_pcc_afc"
+      ],
+      "nivel_conflito": "alto",
+      "categoria_mapa": "fragmentado",
+      "dinamica_resumida": "Município descrito como fragmentado em quatro frentes armadas, com independentes, TCP e CV.",
+      "territorios_mencionados": [
+        {
+          "nome": "Boa Vista",
+          "grupo_associado": "Independente",
+          "status": "área de influência",
+          "observacao": "Área associada à frente independente citada no relatório."
+        },
+        {
+          "nome": "Seac e Novo Tempo",
+          "grupo_associado": "CV",
+          "status": "área de influência",
+          "observacao": "Áreas associadas à frente CV."
+        },
+        {
+          "nome": "Palmital",
+          "grupo_associado": "CV",
+          "status": "área de influência",
+          "observacao": "Área associada à frente CV em aliança local."
+        },
+        {
+          "nome": "Área municipal não especificada",
+          "grupo_associado": "TCP",
+          "status": "frente dissidente",
+          "observacao": "Frente TCP mencionada sem delimitação cartográfica precisa no resumo."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Jaguaré",
+        "linha_1": "Fragmentação total",
+        "linha_2": "Independentes, TCP e CV",
+        "nivel": "Alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3200607",
+      "municipio": "Aracruz",
+      "uf": "ES",
+      "regiao_relatorio": "Interior - Litoral/Norte",
+      "status_predominancia": "tcp_x_pcv",
+      "faccao_predominante": "Disputa TCP x PCV",
+      "grupos_mencionados": [
+        "TCP",
+        "PCV"
+      ],
+      "macro_blocos_presentes": [
+        "tcp_pcc_afc",
+        "pcv_cv"
+      ],
+      "nivel_conflito": "medio_alto",
+      "categoria_mapa": "tcp_x_pcv",
+      "dinamica_resumida": "Município com áreas TCP e áreas PCV em bairros/localidades distintas, segundo o relatório.",
+      "territorios_mencionados": [
+        {
+          "nome": "Segato",
+          "grupo_associado": "TCP",
+          "status": "fortaleza",
+          "observacao": "Área descrita como fortaleza TCP."
+        },
+        {
+          "nome": "Vila do Riacho",
+          "grupo_associado": "TCP",
+          "status": "fortaleza",
+          "observacao": "Área descrita como fortaleza TCP."
+        },
+        {
+          "nome": "Barra do Riacho",
+          "grupo_associado": "PCV",
+          "status": "área de influência",
+          "observacao": "Área vizinha descrita como dominada pelo PCV."
+        },
+        {
+          "nome": "Jacupemba",
+          "grupo_associado": "PCV",
+          "status": "área de influência",
+          "observacao": "Área vizinha descrita como dominada pelo PCV."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Aracruz",
+        "linha_1": "Disputa territorial",
+        "linha_2": "TCP x PCV",
+        "nivel": "Médio-alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3200904",
+      "municipio": "Barra de São Francisco",
+      "uf": "ES",
+      "regiao_relatorio": "Interior - Noroeste",
+      "status_predominancia": "conflito_local_independente",
+      "faccao_predominante": "Grupos locais independentes",
+      "grupos_mencionados": [
+        "Famílias/grupos locais independentes"
+      ],
+      "macro_blocos_presentes": [],
+      "nivel_conflito": "medio_alto",
+      "categoria_mapa": "conflito_local_independente",
+      "dinamica_resumida": "Município descrito com conflito microrregional entre grupos locais, sem filiação clara às macrofacções.",
+      "territorios_mencionados": [
+        {
+          "nome": "Estrela",
+          "grupo_associado": "grupo local independente",
+          "status": "área de influência",
+          "observacao": "Área associada a um dos grupos locais."
+        },
+        {
+          "nome": "Colina",
+          "grupo_associado": "grupo local independente",
+          "status": "área de influência",
+          "observacao": "Área associada ao grupo local rival."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Barra de São Francisco",
+        "linha_1": "Conflito local independente",
+        "linha_2": "Sem macrofacção clara",
+        "nivel": "Médio-alto"
+      },
+      "boletins_ocorrencia": []
+    },
+    {
+      "codigo_ibge": "3202405",
+      "municipio": "Guarapari",
+      "uf": "ES",
+      "regiao_relatorio": "Interior - Litoral/Sul",
+      "status_predominancia": "pcc_tcp_com_frente_independente_pcv",
+      "faccao_predominante": "PCC/TCP com frente independente ou alinhada ao PCV",
+      "grupos_mencionados": [
+        "PCC",
+        "TCP",
+        "PCV",
+        "Independentes"
+      ],
+      "macro_blocos_presentes": [
+        "tcp_pcc_afc",
+        "pcv_cv"
+      ],
+      "nivel_conflito": "medio_alto",
+      "categoria_mapa": "pcc_tcp_com_frente_independente_pcv",
+      "dinamica_resumida": "Município litorâneo com influência PCC/TCP em áreas citadas e presença de frente independente ou alinhada ao PCV.",
+      "territorios_mencionados": [
+        {
+          "nome": "Dom João Batista",
+          "grupo_associado": "PCC/TCP",
+          "status": "área de influência",
+          "observacao": "Área descrita como sob influência consorciada."
+        },
+        {
+          "nome": "Santa Mônica",
+          "grupo_associado": "PCC/TCP",
+          "status": "área de influência",
+          "observacao": "Área descrita como sob influência consorciada."
+        },
+        {
+          "nome": "Coroado",
+          "grupo_associado": "Independente/PCV",
+          "status": "frente local",
+          "observacao": "Área descrita como frente independente ou alinhada ao PCV."
+        }
+      ],
+      "tooltip": {
+        "titulo": "Guarapari",
+        "linha_1": "PCC/TCP + frente local",
+        "linha_2": "Presença independente/PCV",
+        "nivel": "Médio-alto"
+      },
+      "boletins_ocorrencia": []
+    }
+  ],
+  "categorias_mapa": {
+    "disputa_pcv_cv_tcp_pcc": {
+      "label": "Disputa PCV/CV x TCP/PCC",
+      "descricao": "Município com presença dos dois grandes blocos e sem predominância única."
+    },
+    "tcp_afc_pcv_independentes": {
+      "label": "TCP/AFC, PCV e independentes",
+      "descricao": "Município com frentes TCP/AFC, áreas PCV e grupos autônomos."
+    },
+    "pcv_cv_resistencia_tcp": {
+      "label": "PCV/CV com resistência TCP",
+      "descricao": "Município com predominância PCV/CV e reduto de resistência TCP."
+    },
+    "pcc_bdm": {
+      "label": "PCC x BDM",
+      "descricao": "Conflito entre grupos externos ao eixo capixaba principal."
+    },
+    "fragmentado": {
+      "label": "Fragmentado",
+      "descricao": "Município dividido em múltiplas frentes sem predominância única."
+    },
+    "tcp_x_pcv": {
+      "label": "TCP x PCV",
+      "descricao": "Município com disputa territorial entre TCP e PCV."
+    },
+    "conflito_local_independente": {
+      "label": "Conflito local independente",
+      "descricao": "Município com conflito entre grupos locais sem macrofacção clara."
+    },
+    "pcc_tcp_com_frente_independente_pcv": {
+      "label": "PCC/TCP com frente independente/PCV",
+      "descricao": "Município com influência PCC/TCP e presença local paralela."
+    }
+  },
+  "campos_para_frontend": {
+    "hover_municipio": [
+      "municipio",
+      "faccao_predominante",
+      "nivel_conflito",
+      "tooltip.linha_1",
+      "tooltip.linha_2"
+    ],
+    "painel_lateral": [
+      "dinamica_resumida",
+      "grupos_mencionados",
+      "territorios_mencionados",
+      "macro_blocos_presentes"
+    ],
+    "filtros_recomendados": [
+      "nivel_conflito",
+      "categoria_mapa",
+      "grupos_mencionados",
+      "macro_blocos_presentes"
+    ]
+  }
+}
